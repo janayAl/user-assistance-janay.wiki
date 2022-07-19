@@ -1,3 +1,3 @@
 # Title of my document 
-## Subtitle
+## Sub-title
 Here is my documentation 
